@@ -1,7 +1,7 @@
 # Welcome to the PeerAssessmentSystem wiki!
-
-
+[CodeBusters Sprint 1 Planning.xlsx](https://github.com/user-attachments/files/17198082/CodeBusters.Sprint.1.Planning.xlsx)
 ## This is Detailed log of each team member's contribution including time spent on each activity for Sprint 1:
+
 ![Screenshot (1146)](https://github.com/user-attachments/assets/d4cbed97-f885-436b-8e6a-66a60d6efec4)
 
 

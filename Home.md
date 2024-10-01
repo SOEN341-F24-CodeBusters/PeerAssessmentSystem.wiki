@@ -4,4 +4,4 @@ This is Detailed log of each team member's contribution including time spent on 
 ![Screenshot (1146)](https://github.com/user-attachments/assets/d4cbed97-f885-436b-8e6a-66a60d6efec4)
 
 This is the Sprint 1 Plan:
-[Sprint Planning&log.xlsx.zip](https://github.com/user-attachments/files/17198055/Sprint.Planning.log.xlsx.zip)
+[Sprint Planning&log (1).xlsx](https://github.com/user-attachments/files/17198059/Sprint.Planning.log.1.xlsx)

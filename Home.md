@@ -3,10 +3,8 @@
 ## Sprint Planning Detailed log
 This is Detailed log of each team member's contribution including time spent on each activity for Sprint 1 and 2.
 
-
-![Screenshot (1225)](https://github.com/user-attachments/assets/8fd60313-fa15-4c1c-b3da-80da1931df64)
-[Detailed Log.xlsx](https://github.com/user-attachments/files/17536897/Detailed.Log.xlsx)
-
+![Screenshot (1226)](https://github.com/user-attachments/assets/8853081e-6566-41c0-bb57-3b605ece4892)
+[Detailed.Log.xlsx](https://github.com/user-attachments/files/17536943/Detailed.Log.xlsx)
 
 
 ## Sprint 1 Planning

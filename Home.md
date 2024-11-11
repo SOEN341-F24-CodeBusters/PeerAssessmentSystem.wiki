@@ -16,3 +16,6 @@ This is Detailed log of each team member's contribution including time spent on 
 ![Screenshot (1224)](https://github.com/user-attachments/assets/acde2af8-8377-4fa6-ba0b-166cbaca30ea)
 [sprint2_planning.xlsx](https://github.com/user-attachments/files/17536923/sprint2_planning.xlsx)
 
+## Sprint 3 Planning
+![Screenshot (1244)](https://github.com/user-attachments/assets/f8735dcd-4329-4fa7-99ca-2d4b5d99120b)
+

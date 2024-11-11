@@ -1,7 +1,7 @@
 # Welcome to the PeerAssessmentSystem wiki!
 
 ## Sprint Planning Detailed log
-This is Detailed log of each team member's contribution including time spent on each activity for Sprint 1 and 2.
+This is Detailed log of each team member's contribution including time spent on each activity for Sprints 1, 2 and 3.
 
 ![Screenshot (1226)](https://github.com/user-attachments/assets/8853081e-6566-41c0-bb57-3b605ece4892)
 [Detailed.Log.xlsx](https://github.com/user-attachments/files/17536943/Detailed.Log.xlsx)
